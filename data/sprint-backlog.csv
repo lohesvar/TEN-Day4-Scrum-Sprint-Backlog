@@ -1,0 +1,5 @@
+id,product_backlog_id,owner,status,estimate_points,acceptance_criteria
+SP-01,PB-01,Developer A,In Progress,5,Create a task with a non-empty title
+SP-02,PB-02,Developer B,To Do,3,Store and display assignee
+SP-03,PB-03,Developer A,To Do,5,Show remaining points and sprint goal
+SP-04,PB-04,Developer C,To Do,3,Filter tasks by status

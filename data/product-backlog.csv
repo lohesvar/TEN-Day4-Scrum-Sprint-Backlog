@@ -1,0 +1,8 @@
+id,priority,story,acceptance_criteria,estimate_points
+PB-01,Must,As a member I can create a task,Non-empty title is stored and visible,5
+PB-02,Must,As a member I can assign a task,Assignee is shown on task,3
+PB-03,Must,As a lead I can view sprint progress,Remaining points are summarized daily,5
+PB-04,Should,As a member I can filter tasks,Status filter returns matching tasks,3
+PB-05,Should,As a lead I can export a sprint summary,CSV export includes accepted work,5
+PB-06,Could,As a member I can subscribe to updates,Subscribers receive task events,3
+PB-07,Could,As a lead I can review historical velocity,Completed points are grouped by sprint,5
